@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact</title>
+</head>
+<body>
+  <header>
+    <nav>
+      <a href="home.html">Home</a> |
+      <a href="about.html">About</a> |
+      <a href="contact.html">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <h1>Contact Us</h1>
+    <form>
+      <label for="fullName">Full Name</label><br />
+      <input type="text" id="fullName" name="fullName" required /><br /><br />
+
+      <label for="email">Email</label><br />
+      <input type="email" id="email" name="email" required /><br /><br />
+
+      <label for="location">Select Location</label><br />
+      <select id="location" name="location" required>
+        <option value="">Choose a location</option>
+        <option value="Bengaluru">Bengaluru</option>
+        <option value="Hyderabad">Hyderabad</option>
+        <option value="Chennai">Chennai</option>
+        <option value="Madras">Madras</option>
+        <option value="Visakhapatnam">Visakhapatnam</option>
+      </select><br /><br />
+
+      <button type="submit">Submit</button>
+    </form>
+  </main>
+</body>
+</html>
